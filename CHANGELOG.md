@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Replace direct HTTPX clients with HTTPX2; current releases use the OS trust store.
 - Requires Python 3.11 or newer; Python 3.9-3.10 are no longer supported.
+- Dropped the unused PyYAML dependency. troml-dev-status never imported it, and PyYAML has no Python 3.15 wheel, so installing on 3.15 no longer needs a compiler.
 
 ### Added
 - Python 3.15 support.
